@@ -8,6 +8,16 @@ GREY Compressor Pro (v4.0)
 ​অটোমেটিক সেটআপ ও সেভ: প্রথমবার রান করলেই প্রয়োজনীয় প্যাকেজ ইন্সটল হবে এবং কম্প্রেস হওয়া ফাইলগুলো ফোনের Gray_Compression ফোল্ডারে সেভ হবে।
 ​ইন্সটলেশন ও ব্যবহারের নিয়ম
 ​Termux ওপেন করে নিচের কমান্ডগুলো রান করুন। স্টোরেজ পারমিশন চাইলে Allow দেবেন এবং প্রথমবার রান করার সময় প্যাকেজ ইন্সটলের জন্য ইন্টারনেট চালু রাখবেন।
+
+pkg update -y && pkg upgrade -y
+pkg install python git -y
+termux-setup-storage -y
+git clone https://github.com/anonym793/gray_compres.git
+cd gray_compres 
+python gray_compres.py
+
+
+
 ডেভেলপার তথ্য
 ​ডেভেলপার: GREY_NETHUNTER
 ​টেলিগ্রাম চ্যানেল: https://t.me/grey_nethunter_bot
