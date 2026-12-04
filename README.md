@@ -19,5 +19,5 @@ python gray_compres.py
 
 
 ডেভেলপার তথ্য
-​ডেভেলপার: GREY_NETHUNTER
+​ডেভেলপার: GREY_NETHUNTER 
 ​টেলিগ্রাম চ্যানেল: https://t.me/grey_nethunter_bot
