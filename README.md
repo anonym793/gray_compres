@@ -1,47 +1,49 @@
 <div align="center">
 
 # GREY Compressor Pro
-### Version 4.0
+### ভার্সন ৪.০
 
-<img src="grey_nethunter.jpg" alt="GREY Compressor Pro preview 1" width="48%">
-<img src="grey_nethunter..jpg" alt="GREY Compressor Pro preview 2" width="48%">
+<img src="https://raw.githubusercontent.com/anonym793/photo-/main/grey_nethunter.jpg" alt="GREY Compressor Pro - ছবি ১" width="49%">
+<img src="https://raw.githubusercontent.com/anonym793/photo-/main/grey_nethunter..jpg" alt="GREY Compressor Pro - ছবি ২" width="49%">
 
-**A fast file, video and image compression tool for Termux**
-
-[![Developer](https://img.shields.io/badge/Developer-grey__nethunter-00e676?style=for-the-badge)](https://github.com/anonym793)
-[![Platform](https://img.shields.io/badge/Platform-Termux-black?style=for-the-badge)](https://termux.dev/)
+**ফাইল, ভিডিও ও ছবি কমপ্রেস করার Termux টুল**
 
 </div>
 
 ---
 
-## About
+## টুলটি সম্পর্কে
 
-GREY Compressor Pro is designed for Termux users. It helps compress files, videos and images while aiming to preserve quality, using the phone's processor resources to speed up the process.
+GREY Compressor Pro হলো Termux ব্যবহারকারীদের জন্য তৈরি একটি ফাইল, ভিডিও ও ছবি কমপ্রেশন টুল। এটি বড় ফাইলের সাইজ কমাতে সাহায্য করে।
 
-## Installation
+**ডেভেলপার:** `grey_nethunter`
 
-Copy the **entire command block** using the Copy button at the top-right of the code block, then paste it into Termux.
+**টেলিগ্রাম:** [@grey_nethunter_bot](https://t.me/grey_nethunter_bot)
+
+---
+
+## ইনস্টলেশন
+
+নিচের সম্পূর্ণ কমান্ড ব্লকের **Copy** বাটনে চাপ দিয়ে সব কমান্ড একসঙ্গে কপি করুন। এরপর Termux-এ পেস্ট করে রান করুন।
 
 ```bash
 pkg update -y && pkg upgrade -y
-pkg install python git -y
+pkg install python -y
+pkg install git -y
 termux-setup-storage
 git clone https://github.com/anonym793/gray_compres.git
 cd gray_compres
 python gray_compres.py
 ```
 
-> **Note:** When `termux-setup-storage` asks for storage access, approve the Android permission prompt. Run the installation commands in order.
+> **নোট:** `termux-setup-storage` চালানোর পর Android-এ স্টোরেজ পারমিশন চাইলে অনুমতি দিন। কমান্ডগুলো ধারাবাহিকভাবে রান হবে।
 
 ---
 
 <div align="center">
 
-**Developer:** `grey_nethunter`
-
-**Telegram:** [@grey_nethunter_bot](https://t.me/grey_nethunter_bot)
-
-**GREY Compressor Pro · Made for Termux**
+**GREY Compressor Pro**
+<br>
+তৈরি করেছেন: `grey_nethunter`
 
 </div>
